@@ -414,7 +414,7 @@ class _Segment extends StatelessWidget {
   }
 }
 
-/* =====================  VIDEO CARD  ===================== */
+/* =====================  VIDEO CARD  =================== */
 
 class _VideoCard extends StatelessWidget {
   final YoutubeItem item;
