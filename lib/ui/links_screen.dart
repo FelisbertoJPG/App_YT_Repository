@@ -57,15 +57,24 @@ class LinksScreen extends StatelessWidget {
           // Cabeçalho
           Column(
             children: [
-              CircleAvatar(
-                radius: 44,
-                backgroundColor: cs.primary.withOpacity(0.25),
-                child: Text(
-                  'X',
-                  style: TextStyle(
-                    fontSize: 42,
-                    fontWeight: FontWeight.w800,
-                    color: cs.primary,
+              // aro + avatar com o ícone do app
+              Container(
+                padding: const EdgeInsets.all(3),
+                decoration: const BoxDecoration(
+                  shape: BoxShape.circle,
+                ),
+                child: CircleAvatar(
+                  radius: 44,
+                  backgroundColor: const Color(0xFF1C1C1E),
+                  foregroundImage: const AssetImage('assets/icons/app_icon_1024.png'),
+                  // fallback caso o asset não carregue
+                  child: Text(
+                    'X',
+                    style: TextStyle(
+                      fontSize: 42,
+                      fontWeight: FontWeight.w800,
+                      color: cs.primary.withOpacity(.4),
+                    ),
                   ),
                 ),
               ),
