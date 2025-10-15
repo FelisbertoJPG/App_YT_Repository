@@ -1,0 +1,62 @@
+name: yt_repo
+description: Repositório de vídeos de um canal do YouTube com badge AO VIVO/NOVO
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.7.0
+  flutter_dotenv: ^5.1.0
+  url_launcher: ^6.3.0
+  font_awesome_flutter: ^10.7.0
+  flutter_native_splash: ^2.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_native_splash: ^2.4.1
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/icons/app_icon.png
+    # ou diretórios inteiros:
+    - assets/icons/
+    - assets/images/
+
+
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: assets/icons/app_icon_1024.png
+  adaptive_icon_foreground: assets/icons/app_icon_1024.png
+  adaptive_icon_background: "#0D0F13"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: assets/icons/app_icon.png
+  windows:
+    generate: true
+    image_path: assets/icons/app_icon.png
+
+
+
+flutter_native_splash:
+  color: "#0D0F13"     # mesma cor da sua SplashScreen
+  android_12:
+    color: "#0D0F13"
+    image: assets/icons/transparent_432.png   # PNG 100% transparente (432x432)
+    icon_background_color: "#0D0F13"
+  web: false
+
+
+
